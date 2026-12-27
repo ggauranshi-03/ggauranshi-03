@@ -1,141 +1,24 @@
-## Hey there ... I am Gauranshi Gupta 👋
+# Gauranshi Gupta
 
-- 🔭 I'm a Full stack and Blockchain Developer with specialized bachelors degree in Artificial Intelligence and Data Science.
-- 🧓 I'm familier with programming languages like Python, C, C++, Java, Javascript, Solidity and Go. 
-- 💬 Ask me about web development, SQL or NoSQL (MongoDB) database, Blockchain, and AI. 
-- 📫 How to reach me: LinkedIn [@Gauranshi Gupta](https://www.linkedin.com/in/gauranshi-gupta-414865227/) or twitter [@Gupta7Gauranshi](https://twitter.com/Gupta7Gauranshi)
-- 😄 Pronouns: She/Her
+**PhD researcher at IIIT-Delhi · Distributed machine learning and blockchain**
 
+I study how organizations can train models together while keeping their data local. At the Distributed Computing & Learning Lab (DCLL), I work on federated learning, distributed LLM training, and deep learning optimization. My industry experience includes smart contract development at Quranium and engineering consulting at TOTM Labs.
 
-<h2 align="center"><u><b>Knowledge Base</b></u></h2>
-<h3 align="center">Languages</h3>
-<p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> 
-    <img src="https://img.shields.io/badge/Javascript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" 
-      alt="javascript"/> 
-  </a>
-  <a href="https://www.python.org" target="_blank"> 
-    <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"
-      alt="python"/> 
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank"> 
-    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"
-      alt="PHP"/> 
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank"> 
-    <img src="https://img.shields.io/badge/C%20programming-A8B9CC.svg?style=for-the-badge&logo=c&logoColor=white"
-      alt="C"/>
-  </a>
-</p>
-<h3 align="center">Frontend</h3>
-<p align="center">
-      <a href="https://getbootstrap.com" target="_blank">
-    <img src="https://img.shields.io/badge/bootstrap-7952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=white"
-      alt="bootstrap"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank">
-    <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white"
-      alt="Tailwind"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank"> 
-    <img src="https://img.shields.io/badge/reactjs-61DAFB.svg?style=for-the-badge&logo=react&logoColor=black"
-      alt="react"/> 
-  </a>
-  <a href="" target="_blank">
-    <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" alt="React Router"/> 
-  <a href="https://jquery.com/" target="_blank">
-    <img src="https://img.shields.io/badge/jquery-0769AD.svg?style=for-the-badge&logo=jquery&logoColor=white" alt="jquery"/> 
-  </a>
-  <a href="https://nextjs.org/" target="_blank">
-    <img src="https://camo.githubusercontent.com/8552f38715af0ea9f364801b055f7a2448812b49075860983d53a81414349623/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f7374796c653d666f722d7468652d6261646765266d6573736167653d4e6578742e6a7326636f6c6f723d303030303030266c6f676f3d4e6578742e6a73266c6f676f436f6c6f723d464646464646266c6162656c3d" alt="next"/> 
-  </a>
-  </a>
-</p>
-<h3 align="center">Backend</h3>
-<p align="center">
-  <a href="https://nodejs.org" target="_blank"> 
-    <img src="https://img.shields.io/badge/node.js-339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white"
-      alt="nodejs"/> 
-  </a>
-  <a href="https://expressjs.com" target="_blank">
-    <img src="https://img.shields.io/badge/express-000000.svg?style=for-the-badge&logo=express&logoColor=white"
-      alt="express" />
-  <a href="https://expressjs.com" target="_blank">
-    <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens"
-      alt="JWT" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/gauranshi-gupta-414865227/) · [DCLL](https://dcll.iiitd.edu.in/team/) · [Hackathon projects](https://medalist.build/builders/ggauranshi-03)
 
-<h3 align="center">Database</h3>
-<p align="center">
-  <a href="" target="_blank"> 
-    <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase"
-      alt="Firebase"/> 
-  </a>
-  <a href="" target="_blank"> 
-    <img src="https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white"
-      alt="MySQL"/> 
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank"> 
-    <img src="https://img.shields.io/badge/mongodb-47A248.svg?style=for-the-badge&logo=mongodb&logoColor=white"
-      alt="mongodb"/> 
-  </a> 
-</p>
- <h3 align="center">Version Control & CI/CD</h3>
-<p align="center">
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://img.shields.io/badge/git-F05032.svg?style=for-the-badge&logo=git&logoColor=white"
-      alt="git"/>
-  </a>
-  <a href="https://github.com/bindian0509" target="_blank">
-    <img src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="github" />
-  </a>
-</p>
+## Research and open source
 
-<h3 align="center">Cloud & Hosting:</h3>
-<p align="center">
-   <a href="https://aws.amazon.com/" target="_blank">
-    <img  src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="aws"/> 
-  </a>
-   <a href="" target="_blank">
-    <img  src="https://camo.githubusercontent.com/0e86f1762fab93430da0825c20352b3cb424a65f9daa1a6073e3022a94c6dbef/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f7374796c653d666f722d7468652d6261646765266d6573736167653d4d6963726f736f66742b417a75726526636f6c6f723d303037384434266c6f676f3d4d6963726f736f66742b417a757265266c6f676f436f6c6f723d464646464646266c6162656c3d" alt="azure"/> 
-  </a>
-  <a href="" target="_blank">
-    <img  src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/> 
-  </a>
-  <a href="https://firebase.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/firebase-FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black" alt="firebase"/>
-  </a>
-  <a href="https://netlify.com/" target="_blank">
-    <img src="https://img.shields.io/badge/netlify-00C7B7.svg?style=for-the-badge&logo=netlify&logoColor=black" alt="firebase"/>
-  </a>
-  <a href="https://heroku.com" target="_blank"> 
-    <img src="https://img.shields.io/badge/heroku-430098.svg?style=for-the-badge&logo=heroku&logoColor=white"
-      alt="heroku"/> 
-  </a>
-<h3 align="center">Connect with me</h3>
-<div style="margin-top:10px" align="center">
-  <div>
-    <a  href="https://www.linkedin.com/in/gauranshi-gupta-414865227/" target="_blank">
-      <img src="https://img.shields.io/badge/Linked%20In-0A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/>
-    </a>
-    <a href="https://twitter.com/Gupta7Gauranshi" target="_blank">
-      <img src="https://img.shields.io/badge/Twitter-1DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white" alt="example"/>
-    </a>
-  </div>
-</div>
-<div align="center">
-  <h2 align="center" style="margin: 5px 10px;">Github stats:</h2> 
+- **Slakshna** — I co-created a Rust and Python framework for asynchronous, decentralized federated learning across sites. [GitHub](https://github.com/dcll-iiitd/Slakshna) · [Project write-up](https://anantjainn.medium.com/slakshna-4b4060966301)
+- **Project Tapestry** — I contributed to the BharatGen–Monash University proof of concept that fine-tuned OLMo 2 7B across India and Australia. [Milestone report](https://the-ai-alliance.github.io/tapestry/announcements/milestone-zero/)
+- **SOMA** — I co-authored a study of sharpness-aware Muon variants for LLM training, including their behavior after quantization and during fine-tuning. [arXiv](https://arxiv.org/abs/2610.32465) · [Experiment code](https://github.com/ggauranshi-03/atlas_opt)
+- **TRINITY** — I co-authored a paper on hybrid optimization for deep learning with long-tailed data, accepted at DSAA 2026. [Code](https://github.com/ggauranshi-03/Trinity-opt-DSAA2026) · [Conference listing](https://dsaa-2026.vercel.app/accepted-papers)
 
-<a href="https://github.com/ggauranshi-03">
-  <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ggauranshi-03&theme=gruvbox&hide_border=true)](https://github.com/ggauranshi-03" alt="Gauranshi's GitHub Stats Graph"/>
-</a>
-<br><br>
-<a href="https://github.com/ggauranshi-03">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=ggauranshi-03&count_private=true&show_icons=true&theme=gruvbox&hide_border=true&custom_title=Gauranshi%20%27s%20Github%20Stats" alt="Bharat's GitHub Stats" />
-</a>
-</div>
+## Blockchain engineering
 
+- **Quranium staking** — A staking dApp built with Next.js and TypeScript. [GitHub](https://github.com/ggauranshi-03/quranium-staking-function)
+- **Wattwealth** — I co-built a prototype for tokenized renewable energy investment. Our team placed third in PayPal’s PYUSD track at ETHGlobal New Delhi. [ETHGlobal showcase](https://ethglobal.com/showcase/wattwealth-eky7i)
 
+## Tools I use
 
-------
-
+- **ML and distributed systems** — Python, PyTorch, Ray, Hugging Face PEFT, Rust
+- **Smart contracts and full stack** — Solidity, Foundry, TypeScript, React, Next.js, Node.js
